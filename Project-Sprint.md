@@ -1,3 +1,10 @@
+<style type="text/css">
+		@page { margin: 0.79in }
+		p { margin-bottom: 0.1in; line-height: 120% }
+		td p { margin-bottom: 0in }
+		a:link { so-language: zxx }
+	</style>
+
 <p style="margin-bottom: 0in; line-height: 100%">PROJECT:
 GREDU_UNIV(RELABS)</p>
 <p style="margin-bottom: 0in; line-height: 100%">SCRUM MASTER:
