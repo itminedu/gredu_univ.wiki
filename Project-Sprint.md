@@ -1,10 +1,3 @@
-<style type="text/css">
-		@page { margin: 0.79in }
-		p { margin-bottom: 0.1in; line-height: 120% }
-		td p { margin-bottom: 0in }
-		a:link { so-language: zxx }
-	</style>
-
 <p style="margin-bottom: 0in; line-height: 100%">PROJECT:
 GREDU_UNIV(RELABS)</p>
 <p style="margin-bottom: 0in; line-height: 100%">SCRUM MASTER:
@@ -26,27 +19,27 @@ DEVELOPERS: </span><span lang="el-GR">&Gamma;&Iota;&Alpha;&Nu;&Nu;&Eta;&Sigma;
 	<col width="51*">
 	<col width="51*">
 	<tr valign="top">
-		<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #000000; border-right: none; padding: 0in" sdnum="1033;1033;@">
-			<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent"><span style="text-decoration: none">&Kappa;&alpha;&tau;&#940;&lambda;&omicron;&gamma;&omicron;&sigmaf;
+		<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #000000; border-right: none; padding-top: 0.02in; padding-bottom: 0in; padding-left: 0.02in; padding-right: 0in">
+			<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent">&Kappa;&alpha;&tau;&#940;&lambda;&omicron;&gamma;&omicron;&sigmaf;
 			&tau;&omega;&nu; &alpha;&nu;&epsilon;&kappa;&tau;&#941;&lambda;&epsilon;&sigma;&tau;&omega;&nu;
 			&epsilon;&rho;&gamma;&alpha;&sigma;&iota;&#974;&nu; &tau;&omicron;&upsilon;
-			&pi;&rho;&omicron;&#970;&#972;&nu;&tau;&omicron;&sigmaf; </span></span></b></i></font></font></font>
+			&pi;&rho;&omicron;&#970;&#972;&nu;&tau;&omicron;&sigmaf; </span></b></i></font></font></font>
 			</p>
 		</td>
-		<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: none; padding: 0in" sdnum="1033;1033;@">
-			<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent"><span style="text-decoration: none">&Theta;&Epsilon;&Mu;&Alpha;</span></span></b></i></font></font></font></p>
+		<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: none; padding-top: 0.02in; padding-bottom: 0in; padding-left: 0in; padding-right: 0in">
+			<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent">&Theta;&Epsilon;&Mu;&Alpha;</span></b></i></font></font></font></p>
 		</td>
-		<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: none; padding: 0in" sdnum="1033;1033;@">
-			<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent"><span style="text-decoration: none">&Kappa;&Alpha;&Tau;&Alpha;&Sigma;&Tau;&Alpha;&Sigma;&Eta;</span></span></b></i></font></font></font></p>
+		<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: none; padding-top: 0.02in; padding-bottom: 0in; padding-left: 0in; padding-right: 0in">
+			<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent">&Kappa;&Alpha;&Tau;&Alpha;&Sigma;&Tau;&Alpha;&Sigma;&Eta;</span></b></i></font></font></font></p>
 		</td>
-		<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: none; padding: 0in" sdnum="1033;1033;@">
-			<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent"><span style="text-decoration: none">&Alpha;&Nu;&Alpha;&Theta;&Epsilon;&Sigma;&Eta;
-			&Sigma;&Epsilon;</span></span></b></i></font></font></font></p>
+		<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: none; padding-top: 0.02in; padding-bottom: 0in; padding-left: 0in; padding-right: 0in">
+			<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent">&Alpha;&Nu;&Alpha;&Theta;&Epsilon;&Sigma;&Eta;
+			&Sigma;&Epsilon;</span></b></i></font></font></font></p>
 		</td>
-		<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in" sdnum="1033;1033;@">
-			<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent"><span style="text-decoration: none">&Omega;&Rho;&Epsilon;&Sigma;
+		<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding-top: 0.02in; padding-bottom: 0in; padding-left: 0in; padding-right: 0.02in">
+			<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent">&Omega;&Rho;&Epsilon;&Sigma;
 			&Mu;&Epsilon;&Chi;&Rho;&Iota; &Sigma;&Eta;&Mu;&Epsilon;&Rho;&Alpha;
-			3/10</span></span></b></i></font></font></font></p>
+			3/10</span></b></i></font></font></font></p>
 		</td>
 	</tr>
 	<tr valign="top">
@@ -91,27 +84,27 @@ DEVELOPERS: </span><span lang="el-GR">&Gamma;&Iota;&Alpha;&Nu;&Nu;&Eta;&Sigma;
 	<col width="51*">
 	<tbody>
 		<tr valign="top">
-			<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #000000; border-right: none; padding: 0in" sdnum="1033;1033;@">
-				<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent"><span style="text-decoration: none">&Kappa;&alpha;&tau;&#940;&lambda;&omicron;&gamma;&omicron;&sigmaf;
+			<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #000000; border-right: none; padding-top: 0.02in; padding-bottom: 0in; padding-left: 0.02in; padding-right: 0in">
+				<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent">&Kappa;&alpha;&tau;&#940;&lambda;&omicron;&gamma;&omicron;&sigmaf;
 				&tau;&omega;&nu; &alpha;&nu;&epsilon;&kappa;&tau;&#941;&lambda;&epsilon;&sigma;&tau;&omega;&nu;
 				&epsilon;&rho;&gamma;&alpha;&sigma;&iota;&#974;&nu; &tau;&omicron;&upsilon;
-				&pi;&rho;&omicron;&#970;&#972;&nu;&tau;&omicron;&sigmaf; </span></span></b></i></font></font></font>
+				&pi;&rho;&omicron;&#970;&#972;&nu;&tau;&omicron;&sigmaf; </span></b></i></font></font></font>
 				</p>
 			</td>
-			<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: none; padding: 0in" sdnum="1033;1033;@">
-				<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent"><span style="text-decoration: none">&Theta;&Epsilon;&Mu;&Alpha;</span></span></b></i></font></font></font></p>
+			<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: none; padding-top: 0.02in; padding-bottom: 0in; padding-left: 0in; padding-right: 0in">
+				<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent">&Theta;&Epsilon;&Mu;&Alpha;</span></b></i></font></font></font></p>
 			</td>
-			<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: none; padding: 0in" sdnum="1033;1033;@">
-				<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent"><span style="text-decoration: none">&Kappa;&Alpha;&Tau;&Alpha;&Sigma;&Tau;&Alpha;&Sigma;&Eta;</span></span></b></i></font></font></font></p>
+			<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: none; padding-top: 0.02in; padding-bottom: 0in; padding-left: 0in; padding-right: 0in">
+				<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent">&Kappa;&Alpha;&Tau;&Alpha;&Sigma;&Tau;&Alpha;&Sigma;&Eta;</span></b></i></font></font></font></p>
 			</td>
-			<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: none; padding: 0in" sdnum="1033;1033;@">
-				<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent"><span style="text-decoration: none">&Alpha;&Nu;&Alpha;&Theta;&Epsilon;&Sigma;&Eta;
-				&Sigma;&Epsilon;</span></span></b></i></font></font></font></p>
+			<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: none; padding-top: 0.02in; padding-bottom: 0in; padding-left: 0in; padding-right: 0in">
+				<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent">&Alpha;&Nu;&Alpha;&Theta;&Epsilon;&Sigma;&Eta;
+				&Sigma;&Epsilon;</span></b></i></font></font></font></p>
 			</td>
-			<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in" sdnum="1033;1033;@">
-				<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent"><span style="text-decoration: none">&Omega;&Rho;&Epsilon;&Sigma;
+			<td width="20%" bgcolor="#000000" style="border-top: 1px solid #000000; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding-top: 0.02in; padding-bottom: 0in; padding-left: 0in; padding-right: 0.02in">
+				<p align="left" style="text-decoration: none"><font color="#ffffff"><font face="Thorndale, serif"><font size="3" style="font-size: 12pt"><i><b><span style="background: transparent">&Omega;&Rho;&Epsilon;&Sigma;
 				&Mu;&Epsilon;&Chi;&Rho;&Iota; &Sigma;&Eta;&Mu;&Epsilon;&Rho;&Alpha;
-				3/10</span></span></b></i></font></font></font></p>
+				3/10</span></b></i></font></font></font></p>
 			</td>
 		</tr>
 		<tr valign="top">
@@ -123,8 +116,8 @@ DEVELOPERS: </span><span lang="el-GR">&Gamma;&Iota;&Alpha;&Nu;&Nu;&Eta;&Sigma;
 								</p>
 			</td>
 			<td width="20%" style="border-top: none; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: none; padding-top: 0in; padding-bottom: 0.04in; padding-left: 0.04in; padding-right: 0in">
-				<p>&Chi;&rho;&#942;&sigma;&eta; &tau;&omicron;&upsilon; Services
-				module &gamma;&iota;&alpha; &tau;&eta;&nu; &pi;&alpha;&rho;&omicron;&chi;&#942;
+				<p style="margin-bottom: 0.2in">&Chi;&rho;&#942;&sigma;&eta; &tau;&omicron;&upsilon;
+				Services module &gamma;&iota;&alpha; &tau;&eta;&nu; &pi;&alpha;&rho;&omicron;&chi;&#942;
 				&alpha;&nu;&omicron;&iota;&chi;&tau;&#974;&nu; &delta;&epsilon;&delta;&omicron;&mu;&#941;&nu;&omega;&nu;
 								</p>
 				<p><br/>
@@ -139,7 +132,7 @@ DEVELOPERS: </span><span lang="el-GR">&Gamma;&Iota;&Alpha;&Nu;&Nu;&Eta;&Sigma;
 				&Alpha;&Chi;&Iota;&Lambda;&Lambda;&Epsilon;&Alpha;&Sigma;</p>
 			</td>
 			<td width="20%" style="border-top: none; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000; padding-top: 0in; padding-bottom: 0.04in; padding-left: 0.04in; padding-right: 0.04in">
-				<p>9</p>
+				<p>16</p>
 			</td>
 		</tr>
 	</tbody>
@@ -225,6 +218,3 @@ DEVELOPERS: </span><span lang="el-GR">&Gamma;&Iota;&Alpha;&Nu;&Nu;&Eta;&Sigma;
 		</tr>
 	</tbody>
 </table>
-<p style="margin-bottom: 0in; line-height: 100%"><br/>
-
-</p>
