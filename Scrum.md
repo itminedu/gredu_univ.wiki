@@ -19,7 +19,7 @@ DEVELOPERS: </span><span lang="el-GR">&Gamma;&Iota;&Alpha;&Nu;&Nu;&Eta;&Sigma;
  style='border-collapse:collapse;border:none;mso-border-alt:solid black 1.0pt;
  mso-border-themecolor:text1;mso-yfti-tbllook:1184;mso-padding-alt:0in 5.4pt 0in 5.4pt'>
  <tr style='mso-yfti-irow:-1;mso-yfti-firstrow:yes'>
-  <td width=224 valign=top style='width:168.35pt;border-top:solid black 1.0pt;
+  <td width=142 valign=top style='width:106.65pt;border-top:solid black 1.0pt;
   mso-border-top-themecolor:text1;border-left:solid black 1.0pt;mso-border-left-themecolor:
   text1;border-bottom:none;border-right:none;background:black;mso-background-themecolor:
   text1;padding:0in 5.4pt 0in 5.4pt'>
@@ -27,30 +27,45 @@ DEVELOPERS: </span><span lang="el-GR">&Gamma;&Iota;&Alpha;&Nu;&Nu;&Eta;&Sigma;
   normal;mso-yfti-cnfc:5'><b><span lang=EL style='color:white;mso-themecolor:
   background1;mso-ansi-language:EL'>&#937;&#962;<o:p></o:p></span></b></p>
   </td>
-  <td width=213 valign=top style='width:160.05pt;border:none;border-top:solid black 1.0pt;
+  <td width=151 valign=top style='width:113.55pt;border:none;border-top:solid black 1.0pt;
   mso-border-top-themecolor:text1;background:black;mso-background-themecolor:
   text1;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal;mso-yfti-cnfc:1'><b><span lang=EL style='color:white;mso-themecolor:
   background1;mso-ansi-language:EL'>&#920;&#941;&#955;&#969; &#957;&#945; <o:p></o:p></span></b></p>
   </td>
-  <td width=201 valign=top style='width:150.4pt;border-top:solid black 1.0pt;
+  <td width=141 valign=top style='width:106.1pt;border:none;border-top:solid black 1.0pt;
+  mso-border-top-themecolor:text1;background:black;mso-background-themecolor:
+  text1;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal;mso-yfti-cnfc:1'><b><span lang=EL style='color:white;mso-themecolor:
+  background1;mso-ansi-language:EL'>&#911;&#963;&#964;&#949; &#957;&#945;<o:p></o:p></span></b></p>
+  </td>
+  <td width=115 valign=top style='width:86.25pt;border:none;border-top:solid black 1.0pt;
+  mso-border-top-themecolor:text1;background:black;mso-background-themecolor:
+  text1;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal;mso-yfti-cnfc:1'><b><span lang=EL style='color:white;mso-themecolor:
+  background1;mso-ansi-language:EL'>&#928;&#961;&#959;&#963;&#964;&#941;&#952;&#951;&#954;&#949;
+  &#963;&#964;&#959; </span><span style='color:white;mso-themecolor:background1'>sprint<o:p></o:p></span></b></p>
+  </td>
+  <td width=88 valign=top style='width:66.25pt;border-top:solid black 1.0pt;
   mso-border-top-themecolor:text1;border-left:none;border-bottom:none;
   border-right:solid black 1.0pt;mso-border-right-themecolor:text1;background:
   black;mso-background-themecolor:text1;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal;mso-yfti-cnfc:1'><b><span lang=EL style='color:white;mso-themecolor:
-  background1;mso-ansi-language:EL'>&#911;&#963;&#964;&#949; &#957;&#945;<o:p></o:p></span></b></p>
+  background1;mso-ansi-language:EL'>&#911;&#961;&#949;&#962;<o:p></o:p></span></b></p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:0'>
-  <td width=224 valign=top style='width:168.35pt;border:solid black 1.0pt;
+  <td width=142 valign=top style='width:106.65pt;border:solid black 1.0pt;
   mso-border-themecolor:text1;border-right:none;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal;mso-yfti-cnfc:68'><b><span lang=EL style='mso-ansi-language:EL'>&#913;&#957;&#974;&#957;&#965;&#956;&#959;&#962;
   &#967;&#961;&#942;&#963;&#964;&#951;&#962;<o:p></o:p></span></b></p>
   </td>
-  <td width=213 valign=top style='width:160.05pt;border-top:solid black 1.0pt;
+  <td width=151 valign=top style='width:113.55pt;border-top:solid black 1.0pt;
   mso-border-top-themecolor:text1;border-left:none;border-bottom:solid black 1.0pt;
   mso-border-bottom-themecolor:text1;border-right:none;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
@@ -59,8 +74,9 @@ DEVELOPERS: </span><span lang="el-GR">&Gamma;&Iota;&Alpha;&Nu;&Nu;&Eta;&Sigma;
   style='mso-ansi-language:EL'> </span>API<span style='mso-ansi-language:EL'> <span
   lang=EL><o:p></o:p></span></span></p>
   </td>
-  <td width=201 valign=top style='width:150.4pt;border:solid black 1.0pt;
-  mso-border-themecolor:text1;border-left:none;padding:0in 5.4pt 0in 5.4pt'>
+  <td width=141 valign=top style='width:106.1pt;border-top:solid black 1.0pt;
+  mso-border-top-themecolor:text1;border-left:none;border-bottom:solid black 1.0pt;
+  mso-border-bottom-themecolor:text1;border-right:none;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal;mso-yfti-cnfc:64'><span lang=EL style='mso-ansi-language:EL'>&#904;&#967;&#969;
   &#960;&#961;&#972;&#963;&#946;&#945;&#963;&#951; &#963;&#964;&#945;
@@ -77,16 +93,27 @@ DEVELOPERS: </span><span lang="el-GR">&Gamma;&Iota;&Alpha;&Nu;&Nu;&Eta;&Sigma;
   style='mso-ansi-language:EL'> <span lang=EL>&#954;&#945;&#953; </span></span>XML<span
   lang=EL style='mso-ansi-language:EL'><o:p></o:p></span></p>
   </td>
+  <td width=115 valign=top style='width:86.25pt;border-top:solid black 1.0pt;
+  mso-border-top-themecolor:text1;border-left:none;border-bottom:solid black 1.0pt;
+  mso-border-bottom-themecolor:text1;border-right:none;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal;mso-yfti-cnfc:64'>1</p>
+  </td>
+  <td width=88 valign=top style='width:66.25pt;border:solid black 1.0pt;
+  mso-border-themecolor:text1;border-left:none;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal;mso-yfti-cnfc:64'><span lang=EL style='mso-ansi-language:EL'>75<o:p></o:p></span></p>
+  </td>
  </tr>
  <tr style='mso-yfti-irow:1;mso-yfti-lastrow:yes'>
-  <td width=224 valign=top style='width:168.35pt;border-top:none;border-left:
+  <td width=142 valign=top style='width:106.65pt;border-top:none;border-left:
   solid black 1.0pt;mso-border-left-themecolor:text1;border-bottom:solid black 1.0pt;
   mso-border-bottom-themecolor:text1;border-right:none;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal;mso-yfti-cnfc:4'><b><span lang=EL style='mso-ansi-language:EL'>&#933;&#960;&#940;&#955;&#955;&#951;&#955;&#959;&#962;
   &#965;&#960;&#959;&#965;&#961;&#947;&#949;&#943;&#959;&#965;<o:p></o:p></span></b></p>
   </td>
-  <td width=213 valign=top style='width:160.05pt;border:none;border-bottom:
+  <td width=151 valign=top style='width:113.55pt;border:none;border-bottom:
   solid black 1.0pt;mso-border-bottom-themecolor:text1;padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span lang=EL style='mso-ansi-language:EL'>&#935;&#961;&#951;&#963;&#953;&#956;&#959;&#960;&#959;&#953;&#942;&#963;&#969;
@@ -94,16 +121,27 @@ DEVELOPERS: </span><span lang="el-GR">&Gamma;&Iota;&Alpha;&Nu;&Nu;&Eta;&Sigma;
   &#945;&#957;&#945;&#950;&#942;&#964;&#951;&#963;&#951;&#962;
   &#945;&#953;&#964;&#942;&#963;&#949;&#969;&#957;<o:p></o:p></span></p>
   </td>
-  <td width=201 valign=top style='width:150.4pt;border-top:none;border-left:
+  <td width=141 valign=top style='width:106.1pt;border:none;border-bottom:solid black 1.0pt;
+  mso-border-bottom-themecolor:text1;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'><span lang=EL style='mso-ansi-language:EL'>&#925;&#945;
+  &#948;&#941;&#967;&#959;&#956;&#945;&#953; &#964;&#945;
+  &#948;&#949;&#948;&#959;&#956;&#941;&#957;&#945; &#963;&#949;
+  &#956;&#959;&#961;&#966;&#942; </span>CSV<span lang=EL style='mso-ansi-language:
+  EL'>, </span>excel<span lang=EL style='mso-ansi-language:EL'>, </span><span
+  class=SpellE>pdf</span><span style='mso-ansi-language:EL'> <span lang=EL><o:p></o:p></span></span></p>
+  </td>
+  <td width=115 valign=top style='width:86.25pt;border:none;border-bottom:solid black 1.0pt;
+  mso-border-bottom-themecolor:text1;padding:0in 5.4pt 0in 5.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
+  normal'>2</p>
+  </td>
+  <td width=88 valign=top style='width:66.25pt;border-top:none;border-left:
   none;border-bottom:solid black 1.0pt;mso-border-bottom-themecolor:text1;
   border-right:solid black 1.0pt;mso-border-right-themecolor:text1;padding:
   0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'><span lang=EL style='mso-ansi-language:EL'>&#925;&#945; &#948;&#941;&#967;&#959;&#956;&#945;&#953;
-  &#964;&#945; &#948;&#949;&#948;&#959;&#956;&#941;&#957;&#945; &#963;&#949;
-  &#956;&#959;&#961;&#966;&#942; </span>CSV<span lang=EL style='mso-ansi-language:
-  EL'>, </span>excel<span lang=EL style='mso-ansi-language:EL'>, </span><span
-  class=SpellE>pdf</span><span style='mso-ansi-language:EL'> <span lang=EL><o:p></o:p></span></span></p>
+  normal'><span lang=EL style='mso-ansi-language:EL'>35<o:p></o:p></span></p>
   </td>
  </tr>
 </table>
@@ -111,6 +149,8 @@ DEVELOPERS: </span><span lang="el-GR">&Gamma;&Iota;&Alpha;&Nu;&Nu;&Eta;&Sigma;
 <p class=MsoNormal><span lang=EL style='mso-ansi-language:EL'><o:p>&nbsp;</o:p></span></p>
 
 </div>
+
+
 
 <p style="margin-bottom: 0in; line-height: 100%"><br/>
 
